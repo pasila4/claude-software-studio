@@ -26,7 +26,7 @@ Generate implementation-grade PRDs for the shared foundation and every single pa
    - Shared validation schemas, API client, and standard loading/error boundary wrappers
 
 3. **Generate `docs/prds/<page-slug>.md` for Every Page (`product-manager` + `product-designer` + `design-system-architect`):**
-   For **each page** in `docs/PAGE_INVENTORY.md`, create `docs/prds/<page-slug>.md` using `.claude/templates/PAGE_PRD_TEMPLATE.md`:
+   For **each page** in `docs/PAGE_INVENTORY.md`, if any UI layout detail, state behavior, or interaction branch is still ambiguous, resolve it via `/grill-me <page-slug>` (**one question at a time** with a recommended default) before writing the PRD. Then create `docs/prds/<page-slug>.md` using `.claude/templates/PAGE_PRD_TEMPLATE.md`:
    - Exact UI layout & responsive specification
    - Component hierarchy referencing `00-shared-foundation.md` primitives
    - All 5 interactive states (`Loading`, `Empty`, `Error`, `Offline`, `Submitting/Mutating`)

@@ -83,6 +83,13 @@ Phase 7: /run-ticket <ID>       ──▶ One ticket at a time (Owner Agent + QA
 
 At any point, run `/next-step` to inspect live artifacts, view any blocking gaps or open clarifying questions, and get the exact copy-pasteable next command.
 
+### Interactive Design Interrogation (`/grill-me`)
+
+Designing pages and resolving ambiguity happens **one question at a time**:
+
+- Run `/grill-me` (or `/grill-me <page-slug>`) at any point—or let `/intake-and-pages`, `/cross-page-review`, and `/generate-prds` invoke its loop automatically.
+- For each page or feature being designed, Claude inspects existing `docs/` first, walks sequentially through unresolved branches (goal & auth, navigation, reads/writes, interactive states, shared components, edge cases), and asks **strictly one question per turn** paired with a **Recommended Default** so you can simply reply `"yes"` or adjust it.
+
 ---
 
 ## Studio Agent Roster (`.claude/agents/`)
@@ -138,6 +145,7 @@ claude-software-studio/
 │   │   └── security-auditor.md
 │   ├── skills/
 │   │   ├── next-step/SKILL.md
+│   │   ├── grill-me/SKILL.md
 │   │   ├── intake-and-pages/SKILL.md
 │   │   ├── cross-page-review/SKILL.md
 │   │   ├── design-architecture/SKILL.md

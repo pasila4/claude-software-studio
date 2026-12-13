@@ -47,5 +47,5 @@ Audit the whole application surface as a connected graph—catch inconsistencies
 ## Output Contract
 
 - Report shared component candidates and resolved cross-page mismatches.
-- If `OPEN_QUESTIONS_COUNT > 0`: list every `OPEN` question clearly with its recommended default and ask the user to answer them before running `/cross-page-review` again (to mark them resolved).
+- If `OPEN_QUESTIONS_COUNT > 0`: walk through the `OPEN` questions **one at a time** using `/grill-me` style (one question per turn with its **Recommended Default**), updating each answered `Q-ID` to `RESOLVED` immediately until `OPEN_QUESTIONS_COUNT == 0`.
 - If `OPEN_QUESTIONS_COUNT == 0`: instruct the user to run `/design-architecture`.

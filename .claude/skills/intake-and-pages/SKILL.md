@@ -14,14 +14,15 @@ Map **every screen, state, and navigation edge** before cross-page review or arc
 
 ## Procedure
 
-1. **Targeted Discovery (One Crisp Batch):**
-   If the user has not already supplied complete answers, ask concise, high-leverage questions covering:
+1. **Sequential Discovery (`/grill-me` Style — One Question Per Turn):**
+   If the user has not already supplied complete context, ask **one high-leverage question at a time** (always with a **Recommended Default** so the user can accept quickly) instead of dumping a multi-question wall. Walk sequentially through any missing items:
    - Core product idea and primary problem solved
    - User personas / roles (e.g., guest, member, admin, billing owner)
    - Target platforms (`Web`, `Mobile iOS/Android`, or `Web + Mobile`)
-   - Preferred stack (e.g., Next.js, React Native/Expo, Flutter, Node/tRPC, FastAPI, Postgres/Supabase)—offer 1 opinionated default if undecided
+   - Preferred stack (e.g., Next.js, React Native/Expo, Flutter, Node/tRPC, FastAPI, Postgres/Supabase)
    - Non-negotiable constraints (offline mode, payments, multi-tenancy, real-time, compliance)
-   Wait for the user's answers before generating the inventory.
+   - Any page-specific behavior or edge flow that needs clarification while designing `docs/PAGE_INVENTORY.md`
+   Wait for each answer before asking the next question.
 
 2. **Full Screen Mapping (`product-manager` + `product-designer`):**
    Read `.claude/templates/PAGE_INVENTORY.md` and delegate to `product-manager` (with `product-designer` input) to enumerate EVERY screen—never omit auth flows (sign-up, sign-in, forgot/reset password, OAuth callback), onboarding, settings, billing, error/403/404 boundaries, or admin screens.

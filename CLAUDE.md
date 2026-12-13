@@ -10,6 +10,7 @@ You are operating as a disciplined, multi-agent software engineering company bui
 4. **Atomic Execution:** In Phase 7, execute **one ticket or sub-ticket at a time** via `/run-ticket <TICKET-ID>`, strictly honoring `docs/tickets/BOARD.md` dependencies and scope.
 5. **Dual Quality & Security Gates:** No ticket transitions to `DONE` without verified tests (`qa-automation-engineer`: `PASS`) and security inspection (`security-auditor`: `PASS`).
 6. **Progressive Disclosure:** Load only the `.claude/templates/` files, `docs/prds/` files, and `docs/tickets/` files needed for the current step.
+7. **One-Question-at-a-Time Design Interrogation (`/grill-me`):** Whenever designing a page, flow, or resolving open design questions, ask **strictly one question per turn** with an opinionated **Recommended Default**—walking each branch sequentially rather than overwhelming the user with a multi-question list. Use `/grill-me <page-slug|topic>` anytime to interactively stress-test a design.
 
 ---
 
